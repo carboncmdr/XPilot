@@ -80,7 +80,7 @@ Windows users: the official script does not support Windows. Download the matchi
 Install from source (editable mode):
 
 ```bash
-git clone https://github.com/xhqing/XPilot.git
+git clone https://github.com/carboncmdr/XPilot.git
 cd XPilot
 pip install -e .
 ```
@@ -235,7 +235,7 @@ xpilot switch another_node
 
 #### `--update` - Update to the latest release
 
-Checks the project's [GitHub Release](https://github.com/xhqing/XPilot/releases) for a newer version and, if one exists, downloads and installs it automatically (preferring the wheel attached to the release, then the sdist tarball, falling back to building from the tagged source if neither is present).
+Checks the project's [GitHub Release](https://github.com/carboncmdr/XPilot/releases) for a newer version and, if one exists, downloads and installs it automatically (preferring the wheel attached to the release, then the sdist tarball, falling back to building from the tagged source if neither is present).
 
 ```bash
 xpilot --update
@@ -247,7 +247,7 @@ The update source is GitHub Release (this project is not published on PyPI). If 
 
 #### `rollback` - Roll back to a previous release
 
-Installs an older [GitHub Release](https://github.com/xhqing/XPilot/releases). Without `--version`, it rolls back to the release immediately older than the currently running version. With `--version X.Y.Z`, it installs that exact release. Installation reuses the same assets as `--update` (wheel, then sdist tarball, then the tagged source).
+Installs an older [GitHub Release](https://github.com/carboncmdr/XPilot/releases). Without `--version`, it rolls back to the release immediately older than the currently running version. With `--version X.Y.Z`, it installs that exact release. Installation reuses the same assets as `--update` (wheel, then sdist tarball, then the tagged source).
 
 ```bash
 # Roll back to the previous release
@@ -901,7 +901,7 @@ xpilot config set log_level debug
 
 This project is licensed under the [MIT License](LICENSE.md).
 
-Copyright (c) 2026 xhqing and contributors.
+Copyright (c) 2026 carboncmdr and contributors.
 
 ### Attribution
 
@@ -910,4 +910,4 @@ If you reuse or redistribute any part of this project, please:
 - Retain the above copyright notice and the MIT license text.
 - Credit the project by linking back to its source.
 
-**Project URL:** [https://github.com/xhqing/XPilot](https://github.com/xhqing/XPilot)
+**Project URL:** [https://github.com/carboncmdr/XPilot](https://github.com/carboncmdr/XPilot)
