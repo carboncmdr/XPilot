@@ -80,7 +80,7 @@ Windows 用户：官方脚本不支持 Windows，请从 [Xray-core Releases](htt
 从源码安装（开发模式）：
 
 ```bash
-git clone https://github.com/xhqing/XPilot.git
+git clone https://github.com/carboncmdr/XPilot.git
 cd XPilot
 pip install -e .
 ```
@@ -235,7 +235,7 @@ xpilot switch another_node
 
 #### `--update` - 自动升级到最新版
 
-从项目的 [GitHub Release](https://github.com/xhqing/XPilot/releases) 检查最新版本；若比当前版本新，则自动下载并安装（优先用 Release 附带的 wheel，其次 sdist 压缩包，两者都没有时回退到从对应 tag 的源码安装）。
+从项目的 [GitHub Release](https://github.com/carboncmdr/XPilot/releases) 检查最新版本；若比当前版本新，则自动下载并安装（优先用 Release 附带的 wheel，其次 sdist 压缩包，两者都没有时回退到从对应 tag 的源码安装）。
 
 ```bash
 xpilot --update
@@ -247,7 +247,7 @@ xpilot --update
 
 #### `rollback` - 回滚到旧版本
 
-安装一个更早的 [GitHub Release](https://github.com/xhqing/XPilot/releases)。不带 `--version` 时，回滚到严格早于当前版本的最近一个 Release；带 `--version X.Y.Z` 时，安装指定的那个版本。安装复用与 `--update` 相同的资产（优先 wheel，其次 sdist 压缩包，两者都没有时回退到对应 tag 的源码）。
+安装一个更早的 [GitHub Release](https://github.com/carboncmdr/XPilot/releases)。不带 `--version` 时，回滚到严格早于当前版本的最近一个 Release；带 `--version X.Y.Z` 时，安装指定的那个版本。安装复用与 `--update` 相同的资产（优先 wheel，其次 sdist 压缩包，两者都没有时回退到对应 tag 的源码）。
 
 ```bash
 # 回滚到上一个版本
@@ -901,7 +901,7 @@ xpilot config set log_level debug
 
 本项目基于 [MIT 协议](LICENSE.md) 开源。
 
-Copyright (c) 2026 xhqing and contributors。
+Copyright (c) 2026 carboncmdr and contributors。
 
 ### 署名方式
 
@@ -910,4 +910,4 @@ Copyright (c) 2026 xhqing and contributors。
 - 保留上方版权声明与 MIT 协议文本。
 - 通过链接回项目原始来源的方式注明出处。
 
-**项目地址：** [https://github.com/xhqing/XPilot](https://github.com/xhqing/XPilot)
+**项目地址：** [https://github.com/carboncmdr/XPilot](https://github.com/carboncmdr/XPilot)
